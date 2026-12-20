@@ -108,8 +108,3 @@ python3 -m unittest discover tests -v          # 40 тестов
 python3 -m coverage run --source=src/tscli -m unittest discover tests
 python3 -m coverage report -m                  # покрытие 86%
 ```
-# timeseriesprojectpsu
-# timeseriesprojectpsu
-# timeseriesprojectpsu
-# timeseriesprojectpsu
-# timeseriesprojectpsu
