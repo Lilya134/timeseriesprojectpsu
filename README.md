@@ -5,7 +5,7 @@
 
 - Прошева Анастасия Евгеньевна
 - ИТ-3
-- **Репозиторий:** [ссылка на GitHub]
+- https://github.com/Lilya134/timeseriesprojectpsu
 
 ## Предметная область
 
